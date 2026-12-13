@@ -82,20 +82,25 @@ nav a:hover{text-decoration:underline}
 
 <style>
 .honors{padding-block:0 clamp(48px,7vw,88px)}
-.honors h2{font-size:clamp(24px,3vw,30px);margin-bottom:18px}
-.honors ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
-.honors li{border-left:4px solid var(--blue);padding:6px 0 6px 14px;font-weight:500}
+.honors .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,5vw,64px)}
+.honors h2{font-size:clamp(30px,4vw,42px)}
+.honors ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);max-width:38em}
+.honors li{padding:14px 0;border-bottom:1px solid var(--line)}
+.honors li b{font-weight:600}
+.honors li span{color:var(--soft)}
+.honors li span::before{content:"· "}
+@media(max-width:760px){.honors .wrap{grid-template-columns:1fr}.honors li span{display:block}.honors li span::before{content:none}}
 </style>
 <section class="honors">
   <div class="wrap">
     <h2>Recognition</h2>
     <ul>
-      <li>Rackham Public Scholarship Grant, University of Michigan</li>
-      <li>Rackham Merit Fellow, University of Michigan</li>
-      <li>Culture of Health Leader, Robert Wood Johnson Foundation</li>
-      <li>Advocate, Society for Science</li>
-      <li>Lemelson-MIT Excite Award</li>
-      <li>Voya Unsung Heroes Award</li>
+      <li><b>Rackham Public Scholarship Grant</b> <span>University of Michigan</span></li>
+      <li><b>Rackham Merit Fellow</b> <span>University of Michigan</span></li>
+      <li><b>Culture of Health Leader</b> <span>Robert Wood Johnson Foundation</span></li>
+      <li><b>Advocate</b> <span>Society for Science</span></li>
+      <li><b>Lemelson-MIT Excite Award</b></li>
+      <li><b>Voya Unsung Heroes Award</b></li>
     </ul>
   </div>
 </section>
