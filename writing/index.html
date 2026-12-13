@@ -1,0 +1,53 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include head.html %}
+<title>Writing | Devon Riter</title>
+<meta name="description" content="Essays by Devon Riter on community-engaged project-based learning, written from a Detroit chemistry classroom.">
+<link rel="canonical" href="{{ site.url }}/writing/">
+<style>
+.list{padding-top:clamp(32px,5vw,56px)}
+.list h2{font-size:clamp(22px,3vw,28px);margin:0 0 8px}
+.list section+section{margin-top:clamp(36px,5vw,56px)}
+.list ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.list li{padding:20px 0;border-bottom:1px solid var(--line)}
+.list li a{font-family:'Space Grotesk',system-ui,sans-serif;font-weight:700;font-size:clamp(20px,2.6vw,24px);line-height:1.2;text-decoration:none;color:var(--blue2)}
+.list li a:hover{text-decoration:underline}
+.list li span{display:block;font-size:15px;color:var(--soft);margin-top:4px}
+.list li p{margin:8px 0 0;color:var(--soft)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    {% include nav.html %}
+  </div>
+  <div class="read head">
+    <h1>Writing</h1>
+    <p>What I'm learning from running community-engaged projects in my own classroom.</p>
+  </div>
+</header>
+<main class="read list">
+{% if site.posts.size > 0 %}
+  <section>
+    <ul>
+    {% for post in site.posts %}
+      <li><a href="{{ post.url }}">{{ post.title }}</a><span>{{ post.date | date: "%B %-d, %Y" }}</span>{% if post.description %}<p>{{ post.description }}</p>{% endif %}</li>
+    {% endfor %}
+    </ul>
+  </section>
+{% endif %}
+  <section>
+    <h2>Earlier writing, on Medium</h2>
+    <ul>
+      <li><a href="https://medium.com/@devonriter/these-students-wont-do-anything-c93e1aa176c4">"These students won't do anything!" Why a teacher's job is harder than ever.</a><span>June 11, 2024</span></li>
+      <li><a href="https://medium.com/@devonriter/the-real-danger-of-ai-in-k-12-education-8c523dccfde4">The Real Danger of AI in K-12 Education</a><span>June 4, 2024</span></li>
+      <li><a href="https://medium.com/@devonriter/why-hasnt-project-based-learning-taken-off-the-unspoken-problem-with-pbl-be1f1f610846">Why hasn't Project Based Learning taken off? The Unspoken Problem with PBL</a><span>May 22, 2024</span></li>
+    </ul>
+  </section>
+</main>
+{% include foot.html %}
+</body>
+</html>

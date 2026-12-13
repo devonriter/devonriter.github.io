@@ -1,0 +1,26 @@
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121214);--ink:light-dark(#18181b,#f2f2f0);--soft:light-dark(#55555c,#b4b4ba);--blue:#1f3fd1;--blue2:light-dark(#1f3fd1,#9aabff);--sun:#ffd23f;--focus:light-dark(#1f3fd1,#ffd23f);--card:light-dark(#f4f5f6,#1c1c20);--line:light-dark(#e3e4e7,#2c2c31)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.read{max-width:42rem;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.top{background:var(--blue);color:#fff}.top :focus-visible,.foot :focus-visible{outline-color:var(--sun)}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-block:18px}
+nav b a{font-family:'Space Grotesk',system-ui,sans-serif;font-weight:700;font-size:19px;text-decoration:none}
+nav div{display:flex;flex-wrap:wrap;gap:6px 22px}
+nav div a{text-decoration:none;font-weight:500;padding:10px 0}
+nav a:hover{text-decoration:underline}
+.head{padding-block:clamp(28px,5vw,56px) clamp(32px,6vw,64px)}
+.head h1{font-size:clamp(32px,5vw,50px);font-weight:700;max-width:20em}
+.head p{margin:16px 0 0;color:#e3e8ff;max-width:36em}
+.foot{background:var(--blue);color:#fff;padding-block:clamp(36px,5vw,56px) 32px;margin-top:clamp(48px,7vw,88px)}
+.foot p{max-width:36em;color:#e3e8ff;margin:0 0 20px}
+.foot small{display:block;margin-top:32px;opacity:.8;font-size:14px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btns a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:12px;font-weight:600;text-decoration:none;border:2px solid #fff}
+.btns a:first-child{background:var(--sun);border-color:var(--sun);color:#111}
+.btns a:hover{background:#fff2}
+.btns a:first-child:hover{background:#ffe07a;border-color:#ffe07a}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

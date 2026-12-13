@@ -1,0 +1,6 @@
+title: Devon Riter
+url: https://www.devonriter.com
+permalink: /writing/:title/
+exclude:
+  - README.md
+  - STYLE.md

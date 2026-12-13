@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include head.html %}
+<title>{{ page.title }} | Devon Riter</title>
+<meta name="description" content="{{ page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 160 | escape }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}/photo.jpg">
+<meta name="author" content="Devon Riter">
+<style>
+.post{padding-top:clamp(32px,5vw,56px)}
+.post p,.post ul,.post ol,.post blockquote{margin:0 0 1.2em}
+.post h2{font-size:clamp(24px,3vw,30px);margin:1.8em 0 .6em}
+.post h3{font-size:21px;margin:1.6em 0 .5em}
+.post a{color:var(--blue2)}
+.post blockquote{border-left:4px solid var(--blue);padding-left:18px;color:var(--soft)}
+.post img{max-width:100%;height:auto;border-radius:12px}
+.when{font-size:15px;color:#e3e8ff;font-weight:500;margin:0 0 12px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    {% include nav.html %}
+  </div>
+  <div class="read head">
+    <p class="when">{{ page.date | date: "%B %-d, %Y" }}</p>
+    <h1>{{ page.title }}</h1>
+  </div>
+</header>
+<main class="read post">
+{{ content }}
+</main>
+{% include foot.html %}
+</body>
+</html>
