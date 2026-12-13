@@ -4,42 +4,42 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Devon Riter</title>
-<meta name="claude:search" content="A one-page personal website for a Detroit science teacher who builds classroom software. It has a bold red header with a photo of the teacher, a short first-person bio, cards for each project, and a teaching section. Similar to a personal portfolio or calling-card site.">
+<meta name="claude:search" content="A one-page personal website for a Detroit science teacher who builds classroom software. It has a bold cobalt-blue header with a photo of the teacher, a short first-person bio, cards for each project, and a teaching section. Similar to a personal portfolio or calling-card site.">
 <meta name="description" content="Devon Riter is a Detroit chemistry teacher who builds the tools his classroom runs on.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121214);--ink:light-dark(#18181b,#f2f2f0);--soft:light-dark(#55555c,#b4b4ba);--red:#d23f26;--red2:light-dark(#b8341e,#d23f26);--sky:#9fd8f2;--card:light-dark(#f4f5f6,#1c1c20);--line:light-dark(#e3e4e7,#2c2c31)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121214);--ink:light-dark(#18181b,#f2f2f0);--soft:light-dark(#55555c,#b4b4ba);--blue:#1f3fd1;--blue2:light-dark(#1f3fd1,#9aabff);--sun:#ffd23f;--focus:light-dark(#1f3fd1,#ffd23f);--card:light-dark(#f4f5f6,#1c1c20);--line:light-dark(#e3e4e7,#2c2c31)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.05;margin:0}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.05;margin:0}
 a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
-:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.top{background:var(--red);color:#fff}
+.top{background:var(--blue);color:#fff}.top :focus-visible,.foot :focus-visible{outline-color:var(--sun)}
 nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-block:18px}
-nav b{font-family:Archivo;font-weight:800;font-size:19px}
+nav b{font-family:'Space Grotesk',system-ui,sans-serif;font-weight:700;font-size:19px}
 nav div{display:flex;flex-wrap:wrap;gap:6px 22px}
 nav a{text-decoration:none;font-weight:500;padding:10px 0}
 nav a:hover{text-decoration:underline}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding-block:clamp(28px,6vw,72px) clamp(40px,7vw,88px)}
 .hero h1{font-size:clamp(36px,6vw,58px);font-weight:800}
-.hero p{font-size:clamp(17px,2vw,20px);max-width:34em;margin:20px 0 28px;color:#fff3ef}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:34em;margin:20px 0 28px;color:#e3e8ff}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
-.btns a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid #fff}
-.btns a:first-child{background:#fff;color:#a52b17}
+.btns a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:12px;font-weight:600;text-decoration:none;border:2px solid #fff}
+.btns a:first-child{background:var(--sun);border-color:var(--sun);color:#111}
 .btns a:hover{background:#fff2;}
-.btns a:first-child:hover{background:#ffe9e4}
-.me{margin:0;max-width:440px;justify-self:center;border-radius:20px;overflow:hidden;border:6px solid #fff;box-shadow:0 18px 40px #0003;transform:rotate(1.5deg)}
+.btns a:first-child:hover{background:#ffe07a;border-color:#ffe07a}
+.me{margin:0;max-width:440px;justify-self:center;border-radius:28px;overflow:hidden;box-shadow:14px 14px 0 var(--sun)}
 .me img{display:block;width:100%;height:auto}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.me{order:-1;transform:none}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.me{order:-1;max-width:320px;margin-right:14px}}
 </style>
 <header class="top">
   <div class="wrap">
@@ -64,7 +64,7 @@ nav a:hover{text-decoration:underline}
 .about h2{font-size:clamp(30px,4vw,42px)}
 .about p{margin:0 0 16px;max-width:38em}
 .about .sub{color:var(--soft);margin-top:14px}
-.about strong{color:var(--red2)}
+.about strong{color:var(--blue2)}
 @media(max-width:760px){.about .wrap{grid-template-columns:1fr}}
 </style>
 <section class="about" id="about">
@@ -84,7 +84,7 @@ nav a:hover{text-decoration:underline}
 .honors{padding-block:0 clamp(48px,7vw,88px)}
 .honors h2{font-size:clamp(24px,3vw,30px);margin-bottom:18px}
 .honors ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
-.honors li{border-left:4px solid var(--red);padding:6px 0 6px 14px;font-weight:500}
+.honors li{border-left:4px solid var(--blue);padding:6px 0 6px 14px;font-weight:500}
 </style>
 <section class="honors">
   <div class="wrap">
@@ -106,17 +106,17 @@ nav a:hover{text-decoration:underline}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
 .card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px}
 .card h3{font-size:24px}
-.card .tag{font-size:14px;font-weight:600;color:var(--red2)}
+.card .tag{font-size:14px;font-weight:600;color:var(--blue2)}
 .card p{margin:0;color:var(--soft)}
 .card ul{margin:0;padding-left:20px;color:var(--soft);font-size:16px}
 .card .go{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:6px 18px}
-.card .go a{font-weight:600;text-decoration:none;color:var(--red2);padding:8px 0}
+.card .go a{font-weight:600;text-decoration:none;color:var(--blue2);padding:8px 0}
 .card .go a:hover{text-decoration:underline}
 .card.big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px 40px}
 .card.big .go{grid-column:1/-1}
 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-content:start}
-.nums div{border-top:3px solid var(--red);padding-top:8px}
-.nums b{display:block;font-family:Archivo;font-size:clamp(26px,3.4vw,36px);line-height:1.1}
+.nums div{border-top:3px solid var(--blue);padding-top:8px}
+.nums b{display:block;font-family:'Space Grotesk',system-ui,sans-serif;font-size:clamp(26px,3.4vw,36px);line-height:1.1}
 .nums span{font-size:14px;color:var(--soft)}
 @media(max-width:760px){.card.big{grid-template-columns:1fr}}
 </style>
@@ -152,7 +152,7 @@ nav a:hover{text-decoration:underline}
 .teach h2{font-size:clamp(30px,4vw,42px);margin-bottom:24px}
 .rows{display:grid;gap:0;border-top:1px solid var(--line)}
 .rows div{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr);gap:8px 32px;padding:18px 0;border-bottom:1px solid var(--line)}
-.rows b{font-family:Archivo;font-size:19px}
+.rows b{font-family:'Space Grotesk',system-ui,sans-serif;font-size:19px}
 .rows p{margin:0;color:var(--soft)}
 @media(max-width:600px){.rows div{grid-template-columns:1fr}}
 </style>
@@ -168,9 +168,9 @@ nav a:hover{text-decoration:underline}
 </section>
 
 <style>
-.foot{background:var(--red);color:#fff;padding-block:clamp(44px,6vw,72px) 32px}
+.foot{background:var(--blue);color:#fff;padding-block:clamp(44px,6vw,72px) 32px}
 .foot h2{font-size:clamp(30px,4vw,42px)}
-.foot p{max-width:36em;color:#fff3ef}
+.foot p{max-width:36em;color:#e3e8ff}
 .foot small{display:block;margin-top:40px;opacity:.8;font-size:14px}
 </style>
 <footer class="foot" id="contact">
