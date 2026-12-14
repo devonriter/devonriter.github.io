@@ -6,7 +6,11 @@ description: "Schools are moving away from punishment, and that asks more of tea
 
 I was talking with a middle school science teacher a few weeks ago about the biggest challenges she was seeing in her classroom. She immediately told me about a group of students who were continually refusing to engage in her lessons. She mentioned how the students would sit in her class and as she put it, “They won’t do anything.” The teacher had talked with support staff about the issue, and received suggestions like implementing more gallery walks. With a big eye roll, she looked at me and said, “These kids do not want to do gallery walks.”
 
+![A teacher with a lanyard holding his head in frustration](/assets/writing/these-students-wont-do-anything.jpg)
+
 If you talk with teachers, or watch #teachersoftiktok, you probably know behavior issues seem to be increasing in classrooms and exacerbating teacher burnout. Some teachers have even come to describe the classroom as a “war zone.”
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ixiW0mq6XSE" title="Teachers on TikTok struggle with classroom behavior" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
 
 There are a ton of factors contributing to classroom management challenges, including the shift schools are making away from punitive disciplinary measures. NEA Today recently [published an article on corporal punishment in schools](https://www.nea.org/nea-today/all-news-articles/corporal-punishment-schools-still-legal-many-states), and it reminded me how pervasive physical punishment had been as a behavior management tool. Since the inception of public schools, student compliance has often been underpinned by the threat of physical violence. However, this is now changing. As we continue to understand the deep negative psychological outcomes that result from approaches like corporal punishment and school expulsions, teachers are increasingly forced to rely less on traditional negative external motivators (like kicking students out of class) and more on positive intrinsic motivators (like hands-on projects).
 
