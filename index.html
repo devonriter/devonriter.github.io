@@ -108,7 +108,7 @@ nav a:hover{text-decoration:underline}
 <style>
 .work{background:var(--card);padding-block:clamp(48px,7vw,88px);border-block:1px solid var(--line)}
 .work h2{font-size:clamp(30px,4vw,42px);margin-bottom:28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
 .card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px}
 .card h3{font-size:24px}
 .card .tag{font-size:14px;font-weight:600;color:var(--blue2)}
@@ -117,24 +117,19 @@ nav a:hover{text-decoration:underline}
 .card .go{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:6px 18px}
 .card .go a{font-weight:600;text-decoration:none;color:var(--blue2);padding:8px 0}
 .card .go a:hover{text-decoration:underline}
-.card.big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px 40px}
-.card.big .go{grid-column:1/-1}
-.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-content:start}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-content:start;margin-top:8px}
 .nums div{border-top:3px solid var(--blue);padding-top:8px}
 .nums b{display:block;font-family:'Space Grotesk',system-ui,sans-serif;font-size:clamp(26px,3.4vw,36px);line-height:1.1}
 .nums span{font-size:14px;color:var(--soft)}
-@media(max-width:760px){.card.big{grid-template-columns:1fr}}
 </style>
 <section class="work" id="work">
   <div class="wrap">
     <h2>What I've built</h2>
     <div class="grid">
-      <article class="card big">
-        <div>
-          <span class="tag">Web platform · live in my classroom</span>
-          <h3>The Impact Classroom</h3>
-          <p style="margin-top:12px">A web platform for project-based learning with community partners. It puts each class day on the projector, where a student leader runs it. It shows families what their scholar is working on, connects each class with community partners, and helps school leaders see where students and teachers need support.</p>
-        </div>
+      <article class="card">
+        <span class="tag">Web platform · live in my classroom</span>
+        <h3>The Impact Classroom</h3>
+        <p>A web platform for project-based learning with community partners. It puts each class day on the projector, where a student leader runs it. It shows families what their scholar is working on, connects each class with community partners, and helps school leaders see where students and teachers need support.</p>
         <div class="nums">
           <div><b>1,000+</b><span>merged pull requests</span></div>
           <div><b>12</b><span>community partners this year</span></div>
@@ -154,8 +149,7 @@ nav a:hover{text-decoration:underline}
 
 <style>
 .teach{padding-block:clamp(48px,7vw,88px)}
-.teach h2{font-size:clamp(30px,4vw,42px);margin-bottom:14px}
-.teach .lead{margin:0 0 24px;color:var(--soft);max-width:38em}
+.teach h2{font-size:clamp(30px,4vw,42px);margin-bottom:24px}
 .rows{display:grid;gap:0;border-top:1px solid var(--line)}
 .rows div{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr);gap:8px 32px;padding:18px 0;border-bottom:1px solid var(--line)}
 .rows b{font-family:'Space Grotesk',system-ui,sans-serif;font-size:19px}
@@ -165,7 +159,6 @@ nav a:hover{text-decoration:underline}
 <section class="teach" id="teaching">
   <div class="wrap">
     <h2>Teaching</h2>
-    <p class="lead">I grew up in rural South Dakota and followed my father and grandmother into teaching.</p>
     <div class="rows">
       <div><b>High school science</b><p>Chemistry and Environmental Science at University Prep Science &amp; Math in Detroit. Each unit is a project with a community partner.</p></div>
       <div><b>Student product team</b><p>A daily class where a small team of students builds a web app for local nonprofits, using AI.</p></div>
